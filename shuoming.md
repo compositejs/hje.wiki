@@ -1,0 +1,35 @@
+# Hyper-JSON Engine
+
+是一个将 JSON 描述模型转换为 HTML 视图的前端库。
+
+## 安装和引用
+
+通过执行以下命令，可以从 [npm](https://www.npmjs.com/package/hje) 来安装。
+
+```sh
+npm i datasense
+```
+
+另外，你也可以直接下载打包后的[JS脚本文件](https://github.com/compositejs/hje/raw/master/dist/index.js)，并插入你的网页中，来进行使用。
+
+具体安装和引用方法，请[点击此处](./anzhuang)来进行了解。
+
+## 功能
+
+Hyper-JSON Engine (hje) 提供一种通过 JS 描述视图的方案，并可扩展创建事件与绑定，最终生成 HTML 模块或其它自定义视图。
+
+- [JSON → HTML](./tohtml) - 从 JSON 生成 HTML。
+
+## 编译和测试
+
+编译之前，需要先确保安装有 Gulp。然后执行以下命令即可编译。
+
+```sh
+gulp
+```
+
+编译之后，还可以通过执行以下命令来运行所有的单元测试。
+
+```sh
+npm test
+```
