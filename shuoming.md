@@ -16,7 +16,7 @@ npm i datasense
 
 ## 功能
 
-Hyper-JSON Engine (hje) 提供一种通过 JS 描述视图的方案，并可扩展创建事件与绑定，最终生成 HTML 模块或其它自定义视图。
+Hyper-JSON Engine (`Hje`) 提供一种通过 JS 描述视图的方案，并可扩展创建事件与绑定，最终生成 HTML 模块或其它自定义视图。
 
 - [JSON → HTML](./tohtml) - 从 JSON 生成 HTML。
 
