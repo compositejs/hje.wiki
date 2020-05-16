@@ -40,7 +40,7 @@ Hje.render(ele, {
 
 ## Insert script file
 
-You can download the [bundle file](https://raw.githubusercontent.com/compositejs/hje/master/dist/index.js) and insert it into your web page, then you can use the global namespace `Hje`. Following is a sample.
+You can download the [bundle file](https://unpkg.com/hje/dist/index.js) and insert it into your web page, then you can use the global namespace `Hje`. Following is a sample.
 
 ```typescript
 let ele = document.createElement("div");
