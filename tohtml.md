@@ -11,26 +11,22 @@ let ele = document.createElement("div");
 document.body.appendChild(ele);
 
 Hje.render(ele, {
-    attr: {
-        type: "circle",
-    },
-    style: {
-        "color": "#808080", "font-size": "14px"
-    },
-    on: {
-        click(ev) { console.log("ul click", ev); }
-    },
-    children: [
-        {
-            tagName: "ul",
-            children: [
-                { tagName: "li", children: "ABCDEFG" },
-                { tagName: "li", children: "HIJKLMN" },
-                { tagName: "li", children: "OPQ RST" },
-                { tagName: "li", children: "UVW XYZ" },
-            ]
-        }
-    ]
+  attr: {
+    type: "circle",
+  },
+  style: {
+    "color": "#808080", "font-size": "14px"
+  },
+  on: {
+    click(ev) { console.log("ul click", ev); }
+  },
+  children: [
+    {
+      tagName: "ul",
+      children: ["ABCDEFG", "HIJKLMN", "OPQ RST", "UVW XYZ"]
+        .map(ele => ({ tag: "li", children: ele }))
+    }
+  ]
 });
 ```
 
