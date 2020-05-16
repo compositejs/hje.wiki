@@ -51,7 +51,7 @@ Hje.render(ele, {
 
 ## 直接引入JS文件
 
-你可以将[打包JS脚本文件](https://github.com/compositejs/hje/raw/master/dist/index.js)下载到本地，并通过`script`标签插入到你的页面中。然后，可以通过`Hje`命名空间来进行访问。如下示例。
+你可以将[打包JS脚本文件](https://unpkg.com/hje/dist/index.js)下载到本地，并通过`script`标签插入到你的页面中。然后，可以通过`Hje`命名空间来进行访问。如下示例。
 
 ```typescript
 let ele = document.createElement("div");
