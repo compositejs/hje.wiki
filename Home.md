@@ -23,10 +23,10 @@ Hyper-Json Engine (`Hje`) provides a way to describe the view by JavaScript with
 
 ## Building / Testing
 
-You may need install Gulp to build. Following is the command line to build this project including the source and test cases.
+You may need install `gulp` and `tsc` to build. Following is the command line to build this project including the source and test cases.
 
 ```sh
-gulp
+npm run-script build
 ```
 
 You can run all test cases after building by following command line.
