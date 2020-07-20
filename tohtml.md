@@ -30,4 +30,4 @@ Hje.render(ele, {
 });
 ```
 
-[Back](../README) | [Next](../component)
+[Back](./README) | [Next](./component)
